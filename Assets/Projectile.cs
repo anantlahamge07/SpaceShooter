@@ -17,7 +17,7 @@ public class Projectile : MonoBehaviour
         float topEdge = 5.3f;
         if (transform.position.y > topEdge)
         {
-            Destroy(this);
+            Destroy(gameObject);
         }
     }
 }
